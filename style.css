@@ -103,7 +103,7 @@ label .close_btn {
     background-color: lightgray ;
     min-height: 100vh;
     padding: 10px 10px;
-    background-image: url(../images/bg5.jpg);
+    background-image: url('images/bg5.jpg');
     background-size: cover;
     background-position: 60% 0%;
     
@@ -507,6 +507,7 @@ label .close_btn {
 .gallery_container .gallery_items:hover img {
     transform: scale(1.2);
 }
+
 
 
 
