@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIF Machine Shop</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <div class="navLogo">
+            <a href="#">
+                <img src="images/machineshop logo .png" alt="machineShopLogo">
+                <h2><span>CIF</span> Machine Shop</h2>
+            </a>    
+        </div>
+
+        <input type="checkbox" id="click">
+        <label for="click">
+            <i class="menu_btn bx bx-menu"></i>
+            <i class="close_btn bx bx-x"></i>
+        </label>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+                <a href="#productsection" class="dropdownButton">Products</a>
+                <div class="dropDownContent">
+                    <a href="#productsection">Bolts</a>
+                    <a href="#productsection">Nuts</a>
+                    <a href="#productsection">Flange</a>
+                </div>
+            </li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <section class="heroSection">
+        <div class="sectionContainer"></div>
+            <div class="heroContainer"></div>
+                <div class="textSection">
+                    <h2>Precision in Every Turn</h2>
+                    <h3>
+                        CIF Machine Shop delivers high-precision 
+                        lathe machining tailored to demanding specification 
+                        From custom shafts to precision threads, we produce 
+                        reliable parts with speed, consistency, and expert 
+                        care.
+                    </h3>
+                </div>
+        <div class="videocontainer">
+        <iframe id="video" class="video" src="https://www.youtube.com/embed/wbnaHgSttVo?si=uPqjjFO4e_hQ5m89" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="missionvisiongoals">        
+        <div class="mission">
+            <h3>Mission</h3>
+            <p>To deliver precision-turned components with 
+              unmatched consistency, craftsmanship, and 
+              speed—empowering industries that demand reliability 
+              and refined engineering.
+            </p>
+        </div>
+
+        <div class="vision">
+            <h3>Vision</h3>
+            <p>To be the benchmark in lathe machining, where 
+              requirements meets mechanical excellence, and 
+              every part reflects intentional design and 
+              technical mastery.
+            </p>
+        </div>
+
+        <div class="goals">
+            <h3>Goals</h3>
+            <p>Our goal is to deliver precision turned 
+              parts with consistent accuracy, fast turnaround, 
+              and refined craftsmanship. We focus on optimizing
+              production workflows, expanding our capabilities.
+            </p>
+        </div>
+        </div>
+    </section>
+
+    <section class="productsection" id="productsection">
+      <div class="itemsection" id="products">
+        <div class="itemsheader"><span>Bolts</span>
+        <div class="bolts">
+            <h3>M10 x 50 mm Hex Bolt (Class 8.8)</h3>
+            <img src="images/pbolts.png" alt="bolts photo">
+            <button class="specsButton" id="specsBoltsButton">Specification>></button><br>
+            <ul class="specs" id="boltspecs" style="display: none;">
+              <li>▪Diameter: 10 mm</li>
+              <li>▪Thread Pitch: 1.5 mm (standard)</li>
+              <li>▪Length: 50 mm</li>
+              <li>▪Grade: 8.8 (tensile strength ~800 MPa)</li>
+              <li>▪Material: Zinc-plated carbon steel</li>
+              <li>▪Head Type: Hex</li>
+            </ul>
+            <label for="counter">Items:</label><br>
+            <div class="itembutton">
+            <button class="addButton" id="BoltaddBtn">+</button>
+            <span id="Boltcounter">0</span>
+            <button class="minusButton" id="BoltminusBtn">-</button><br>
+            <button class="Addtocart" id="addBolt">Add to List</button>
+            </div>
+        </div>
+        </div>
+
+        <div class="itemsheader"><span>Nuts</span>
+        <div class="nuts">
+            <h3>ASTM A194 Grade 2H Heavy Hex Nut</h3>
+            <img src="images/pnuts.png" alt="nuts photo">
+              <button class="specsButton" id="specsNutsButton">Specification>></button><br>
+              <ul class="specs" id="nutspecs" style="display: none">
+                <li>▪Size: ¾"-10 UNC</li>
+                <li>▪Material: Carbon steel, quenched and tempered</li>
+                <li>▪Finish: Black oxide or galvanized</li>
+                <li>▪Proof Load: ~175,000 psi</li>
+                <li>▪Application: High-pressure flanged joints, valves, and fitting</li>
+              </ul> 
+            <label for="counter">Items:</label><br>
+            <div class="itembutton">
+            <button class="addButton" id="NutaddBtn">+</button>
+            <span id="Nutcounter">0</span>
+            <button class="minusButton" id="NutminusBtn">-</button><br>
+            <button class="Addtocart" id="addNut">Add to List</button>
+            </div>
+        </div>
+        </div>
+
+        <div class="itemsheader"><span>Flange</span>
+        <div class="flange">
+            <h3>ASME B16.5 Weld Neck Flange</h3>
+            <img src="images/pflange.png" alt="flange photo">
+            <button class="specsButton" id="specsFlangeButton">Specification>></button><br>
+              <ul class="specs" id="flangespecs" style="display: none">
+                <li>▪OD: 9 inches</li>
+                <li>▪Bolt Circle: 7.5 inches</li>
+                <li>▪Bolt Holes: 8 holes, ¾ inch diameter</li>
+                <li>▪Thickness: ~1 inch</li>
+                <li>▪Material: ASTM A105 (carbon steel)</li>
+                <li>▪Face Type: Raised Face</li>
+                <li>▪Connection: Weld Neck</li>
+              </ul>
+            <label for="counter">Items:</label><br>
+            <div class="itembutton">
+            <button class="addButton" id="FlangeaddBtn">+</button>
+            <span id="Flangecounter">0</span>
+            <button class="minusButton" id="FlangeminusBtn">-</button><br>
+            <button class="Addtocart" id="addFlange">Add to List</button>
+            </div>
+        </div>
+        </div>
+        </div>
+        <div class="listContainer" id="listContainer"> Item List:
+          <div class="itemList" id="itemList">
+          </div>
+          <button class="purchase" id="purchase">Purchase</button>
+          <button class="reset" id="reset">Clear Items</button>
+        </div>
+
+
+    </section>
+
+
+
+    <section class="gallery" id="gallery">
+      <h2 class="section_title">Gallery</h2><br>
+      <div class="section_container">
+        <div class="gallery_container">
+          <div class="gallery_items">
+            <img src="images/machining 1.png" alt="Gallery Image" />
+          </div>
+          <div class="gallery_items">
+            <img src="images/machining 2.png" alt="Gallery Image" />
+          </div>
+          <div class="gallery_items">
+            <img src="images/milling 1.png" alt="Gallery Image" />
+          </div>
+          <div class="gallery_items">
+            <img src="images/milling 2.png" alt="Gallery Image" />
+          </div>
+          <div class="gallery_items">
+            <img src="images/welding 1.png" alt="Gallery Image" />
+          </div>
+          <div class="gallery_items">
+            <img src="images/welding 2.png" alt="Gallery Image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="contact" id="contact">
+      <h2 class="section_title">Contact Us</h2>
+      <div class="section_container">
+        <div class="contact_container">
+          <div class="contact_form">
+            <form action="#">
+              <div class="field">
+                <label for="Name">Full Name</label>
+                <input type="text" id="Name" placeholder="Your Name" required />
+                <p id="invalidName"></p>
+              </div>
+              <div class="field">
+                <label for="email">Your Email</label>
+                <input
+                  type="text"
+                  id="email"
+                  placeholder="Your Email"
+                  required
+                />
+                <p id="invalidemail"></p>
+              </div>
+              <div class="field">
+                <label for="number">Your Number</label>
+                <input
+                  type="number"
+                  id="number"
+                  placeholder="Your Contact Number"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="textarea">Message/Inquiries</label>
+                <textarea 
+                  name="textarea"
+                  id="textarea"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+                <p id="invalidMessage"></p>
+              </div>
+
+              <button class="button" id="submit">Submit</button>
+            </form>
+          </div>
+
+          <div class="contact_text">
+            <div class="contact_items">
+              <i class="bx bx-current-location"></i>
+              <div class="contact_details">
+                <h3>Our Location</h3>
+                <p>Quezon City, Philippines</p>
+              </div>
+            </div>
+            <div class="contact_items">
+              <i class="bx bxs-envelope"></i>
+              <div class="contact_details">
+                <h3>General Inquries</h3>
+                <p>CIFMachine@xyz.com</p>
+              </div>
+            </div>
+            <div class="contact_items">
+              <i class="bx bxs-phone-call"></i>
+              <div class="contact_details">
+                <h3>Call Us</h3>
+                <p>+63 1234567890</p>
+              </div>
+            </div>
+            <div class="contact_items">
+              <i class="bx bxs-time-five"></i>
+              <div class="contact_details">
+                <h3>Our Timing</h3>
+                <p>Mon-Sun : 10:00 AM - 7:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
